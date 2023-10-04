@@ -5,3 +5,4 @@ RAFAEL MOLINA JIMÉNEZ.- DIP. PRESIDENTE.- CARLOS IXTLAPALE GÓMEZ.- DIP. SECRET
 Por lo tanto mando se imprima, publique, circule y se le dé el debido cumplimiento.
 Dado en el Palacio del Poder Ejecutivo del Estado. En la Ciudad de Tlaxcala de Xicohténcatl, a los doce días del mes de julio del 2006.
 EL GOBERNADOR DEL ESTADO.- HÉCTOR ISRAEL ORTIZ ORTIZ.- Firma Autógrafa.- EL SECRETARIO DE GOBIERNO.- SERGIO GONZÁLEZ HERNÁNDEZ.- Firma Autógrafa.
+N. DE E. A CONTINUACION SE TRANSCRIBEN LOS ARTICULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.
