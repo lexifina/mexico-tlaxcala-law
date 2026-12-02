@@ -1,0 +1,21 @@
+{
+ "corpus": "mx/tlaxcala/acts",
+ "path": "mexico/tlaxcala/acts",
+ "acts": 193,
+ "future_branch": "futuro",
+ "publisher": "Suprema Corte de Justicia de la Nación, Legislación (legislacion.scjn.gob.mx)",
+ "name": "Tlaxcala",
+ "code": "MX-TLA",
+ "language": "es",
+ "coverage": "193 acts, 520 dated versions from 1918-10-03 to 2026-09-02",
+ "history": "in-force",
+ "history_from": "1918-10-03",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Suprema Corte de Justicia de la Nación, Legislación (legislacion.scjn.gob.mx).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
